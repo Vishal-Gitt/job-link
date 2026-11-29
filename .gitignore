@@ -1,0 +1,6 @@
+.clasprc.json
+.clasp.json
+.env
+.env.*
+JobLinkPhoto.gs
+node_modules/
